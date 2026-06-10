@@ -30,10 +30,11 @@ print(df["heartrate"].mean())
 
 # find the maximum age
 oldest_age = df["age"].max()  # gives 67
-
 # filter the row where age equals that maximum
 print(df[df["age"] == oldest_age])
 
 print(df.head(3))
 # count how many patients are from Abuja
 print(df[df["city"] == "Abuja"].shape[0])
+
+print("Bobola is smart")
